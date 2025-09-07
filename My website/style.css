@@ -1,0 +1,88 @@
+body {
+  font-family: sans-serif;
+  background: #f0f0f0;
+  padding: 20px;
+}
+form {
+  background: white;
+  padding: 15px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+}
+input, button {
+  width: 100%;
+  margin: 8px 0;
+  padding: 10px;
+}
+.admin-top {
+  text-align: right;
+  margin-bottom: 20px;
+}
+/* Background image for the whole page */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: url('../assets/bg.jpg') no-repeat center center fixed;
+  background-size: cover;
+  margin: 0;
+  padding: 0;
+}
+
+/* Container styling */
+form {
+  background: rgba(255, 255, 255, 0.9);
+  padding: 20px;
+  margin: 30px auto;
+  max-width: 400px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+/* Input fields with icons */
+input {
+  width: 100%;
+  padding: 10px 40px 10px 40px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background-repeat: no-repeat;
+  background-position: 10px center;
+  background-size: 20px;
+}
+
+#loginUsername, #regUsername {
+  background-image: url('../assets/user-icon.png');
+}
+
+#regMobile {
+  background-image: url('../assets/phone-icon.png');
+}
+
+/* Buttons */
+button {
+  width: 100%;
+  padding: 12px;
+  background-color: #0078D4;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #005a9e;
+}
+
+/* Admin button top right */
+.admin-top {
+  text-align: right;
+  padding: 10px;
+}
+
+.admin-top button {
+  background-color: #333;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 4px;
+}
